@@ -1,0 +1,92 @@
+body { 
+  background-color: #f8f9fa; 
+  color: #2d2d2d; 
+  font-family: 'Segoe UI', Tahoma, sans-serif; 
+}
+
+/* Заголовок */
+.festival-header {
+  background: #9cd868;
+  border-radius: 0 0 50px 0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  color: white;
+  padding: 40px;
+}
+.festival-header h1 { 
+  font-weight: 900; 
+  text-transform: uppercase; 
+  margin-bottom: 5px; 
+}
+.festival-header p { 
+  font-size: 1.2rem; 
+  opacity: 0.9; 
+  font-style: italic; 
+}
+
+/* фото та інфо-блок */
+.gallery-wrap {
+  background: #ccc;
+  border-radius: 30px;
+  height: 450px;
+  overflow: hidden;
+}
+.gallery-wrap img { 
+  width: 100%; 
+  height: 100%; 
+  object-fit: cover; 
+}
+
+.about-box {
+  background: #addf87;
+  border-radius: 30px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Програма заходів */
+.prog-card {
+  background: white;
+  border: none;
+  border-radius: 20px;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+.prog-card:hover { transform: translateY(-5px); }
+.icon-box { font-size: 2rem; margin-bottom: 10px; }
+
+/* Кнопка реєстрації */
+.btn-reg {
+  background: #222;
+  color: #fff;
+  border-radius: 50px;
+  padding: 15px 40px;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 2px solid #222;
+  transition: 0.3s;
+}
+.btn-reg:hover { background: transparent; color: #222; }
+
+/* Нижні секції */
+.box-yellow { background: #f9e076; border-radius: 30px; padding: 30px; }
+.box-green { background: #addf87; border-radius: 30px; padding: 30px; }
+
+.scroll-inner {
+  max-height: 280px;
+  overflow-y: auto;
+  background: rgba(255,255,255,0.4);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+footer {
+  background: #9cd868;
+  border-radius: 60px 60px 0 0;
+  color: white;
+  padding: 60px 0;
+  margin-top: 80px;
+}
